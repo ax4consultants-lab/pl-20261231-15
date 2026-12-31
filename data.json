@@ -1,0 +1,105 @@
+{
+  "title": "Asbestos Removalists AU (state WHS registers)",
+  "fetched_at": "2026-12-31T02:31:03+00:00",
+  "states": {
+    "ACT": "Australian Capital Territory",
+    "NSW": "New South Wales",
+    "NT": "Northern Territory",
+    "QLD": "Queensland",
+    "SA": "South Australia",
+    "TAS": "Tasmania",
+    "VIC": "Victoria",
+    "WA": "Western Australia"
+  },
+  "sources": [
+    {
+      "state": "ACT",
+      "label": "act_regulator",
+      "name": "WorkSafe ACT",
+      "url": "https://www.worksafe.act.gov.au/",
+      "usable": true,
+      "http_code": "200",
+      "status": "Homepage only",
+      "detail": "The WorkSafe ACT homepage links to asbestos licensing information. It contains no individual licence records."
+    },
+    {
+      "state": "NSW",
+      "label": "nsw_regulator",
+      "name": "SafeWork NSW",
+      "url": "https://www.safework.nsw.gov.au/licences-and-registrations/licensed-asbestos-removalists",
+      "usable": false,
+      "http_code": "404",
+      "status": "source unavailable (HTTP 404)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "NSW",
+      "label": "nsw_open_data",
+      "name": "NSW Open Data",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=asbestos&rows=5",
+      "usable": true,
+      "http_code": "200",
+      "status": "Catalogue only",
+      "detail": "The NSW catalogue lists the “Asbestos and Demolition” register. The catalogue describes the register but contains no individual licence records.",
+      "register_reference": "https://api.nsw.gov.au/Product/Index/31"
+    },
+    {
+      "state": "QLD",
+      "label": "qld_regulator",
+      "name": "WorkSafe Queensland",
+      "url": "https://www.worksafe.qld.gov.au/",
+      "usable": false,
+      "http_code": "403",
+      "status": "source unavailable (HTTP 403)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "SA",
+      "label": "sa_regulator",
+      "name": "SafeWork SA",
+      "url": "https://www.safework.sa.gov.au/",
+      "usable": true,
+      "http_code": "200",
+      "status": "Partial homepage",
+      "detail": "Only the first 200,000 of 349,822 bytes of the SafeWork SA homepage were saved. This portion contains no individual licence records."
+    },
+    {
+      "state": "TAS",
+      "label": "tas_regulator",
+      "name": "WorkSafe Tasmania",
+      "url": "https://worksafe.tas.gov.au/",
+      "usable": false,
+      "http_code": "403",
+      "status": "source unavailable (HTTP 403)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "VIC",
+      "label": "vic_regulator",
+      "name": "WorkSafe Victoria",
+      "url": "https://www.worksafe.vic.gov.au/asbestos-licensing",
+      "usable": false,
+      "http_code": "404",
+      "status": "source unavailable (HTTP 404)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "WA",
+      "label": "wa_regulator",
+      "name": "WorkSafe WA",
+      "url": "https://www.commerce.wa.gov.au/worksafe",
+      "usable": true,
+      "http_code": "200",
+      "status": "Homepage only",
+      "detail": "The WorkSafe WA homepage links to asbestos information and licence applications. It contains no individual licence records."
+    }
+  ],
+  "licence_fields": [
+    "state",
+    "licence_holder",
+    "licence_number",
+    "class",
+    "expiry"
+  ],
+  "licences": []
+}

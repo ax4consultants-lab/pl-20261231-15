@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Asbestos Removalists AU (state WHS registers)</title>
+<style>
+:root{--ink:#112f2a;--muted:#526863;--green:#006953;--line:#d8e2de;--paper:#f8faf9}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--ink);font:16px/1.5 'Segoe UI',Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;border:none;padding:0;background:none;font-weight:600;gap:9px}
+:focus-visible{outline:3px solid #17887c;outline-offset:3px}
+header :focus-visible{outline-color:#ffd078}
+.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1140px,90%);margin:auto}
+header{background:#103c34;color:#fff}
+header .wrap,.brand,.meta,.date,.tabs,.bar,.jurisdiction,.rowhead,.address{display:flex;align-items:center}
+header .wrap{height:70px;justify-content:space-between}
+.brand{gap:12px;font-size:21px;font-weight:700;letter-spacing:-.7px}
+.brand svg{width:37px;height:37px}
+.meta{gap:23px;font-size:14px}
+.date{gap:9px;color:#dfede7}
+.date .icon{color:#b4d9c8;width:17px}
+#about{border-left:1px solid #51766c;padding-left:23px}
+#about:hover{color:#b9efd1}
+.hero{background:#e3f2e9;border-bottom:1px solid #cbded4;overflow:hidden}
+.hero .wrap{position:relative;min-height:229px;display:flex;align-items:center}
+.scene{overflow:visible;position:absolute;right:-5%;bottom:-1px;width:52%}
+.intro{position:relative;padding:42px 0}
+.kicker{display:flex;gap:10px;align-items:center;color:#146952;font-weight:bold;font-size:12px;letter-spacing:1.8px}
+.kicker:before{content:"";background:#258164;width:28px;height:3px}
+h1{font-size:clamp(34px,4.1vw,54px);letter-spacing:-.05em;line-height:1.12;margin:13px 0 14px;color:#0c392f}
+h1 span{color:#11775d}
+.intro p{margin:0;color:#3b5d54;font-size:clamp(15px,1.33vw,18px);line-height:1.5;max-width:53vw}
+.bar{justify-content:space-between;border-bottom:1px solid var(--line);padding-top:10px}
+.tabs{gap:34px}
+.tabs button{height:68px;position:relative;color:#596b67;font-size:16px}
+.tabs button[aria-pressed=true],.tabs button:hover{color:var(--green)}
+.tabs button[aria-pressed=true]:after{content:"";height:3px;position:absolute;bottom:-1px;left:0;right:0;background:currentColor;border-radius:3px 3px 0 0}
+.count{font-size:13px;color:#526560;background:#e7edeb;min-width:24px;line-height:22px;border-radius:6px}
+[aria-pressed=true] .count{color:var(--green);background:#d8eee4}
+.outline{padding:9px 15px;background:white;border:1px solid #b9cfc7;border-radius:8px;font-size:14px;color:#135e4b;box-shadow:0 1px 2px #08271f06}
+.outline:hover{background:#e6f3eb;border-color:#72ac9a}
+.outline .icon{width:17px;height:17px}
+button:disabled{opacity:.55;cursor:default}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) 228px 195px;gap:14px;margin:24px 0 20px}
+.control{position:relative;display:flex;align-items:center}
+.control svg{position:absolute;left:15px;color:#5c756f;pointer-events:none}
+.control .down{left:auto;right:13px;width:17px;color:var(--ink)}
+input,select{width:100%;background:white;min-width:0;border:1px solid #cedbd6;border-radius:9px;height:46px;font-size:15px;padding:0 12px 0 44px;box-shadow:0 1px 2px #08271f06}
+select{appearance:none;padding-right:32px}
+input::placeholder{color:#637771}
+.results{border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 2px 5px #17362e05;background:white}
+table{border-spacing:0;text-align:left;width:100%;font-size:15px;table-layout:fixed}
+th{font-size:12px;font-weight:700;color:#445e57;text-transform:uppercase;letter-spacing:1px;background:#eef4f1;height:46px}
+th,td{padding:0 23px}
+th button{letter-spacing:inherit;text-transform:inherit;font-weight:inherit}
+th button:hover{color:var(--green)}
+th .icon{width:15px;height:15px;color:var(--green);stroke-width:2.2}
+th[aria-sort=descending] svg,.more[aria-expanded=true] .icon{transform:rotate(180deg)}
+.sources th:first-child{width:34%}
+.sources th:nth-child(2){width:29%}
+.sources th:last-child{width:60px}
+td{border-top:1px solid #e3ebe7;height:64px}
+.jurisdiction{gap:15px;font-weight:600}
+.abbr{display:inline-block;min-width:48px;border-radius:6px;line-height:27px;text-align:center;font-size:12px;letter-spacing:.5px;color:#165e4d;background:#e5f1eb;font-weight:700}
+.status{display:inline-flex;align-items:center;gap:8px;background:#edf3fc;color:#315f85;padding:4px 11px;border-radius:20px;font-size:13px;font-weight:500;line-height:1.5}
+.status:before{content:"";width:7px;height:7px;background:#5286b8;border-radius:50%;flex:none}
+.unavailable{background:#fff3dc;color:#89510a}
+.unavailable:before{background:#e4951d}
+.missing{background:#eff2f2;color:#566564}
+.missing:before{background:#879793}
+.more{color:#42635a;width:32px;height:32px;border-radius:50%;float:right}
+.more:hover{background:#dfefe9}
+.expandable{cursor:pointer}
+.expandable:hover,.open{background:#f6faf8}
+.detail td{padding:18px 24px 22px;background:#f6faf8;height:auto;border-top:1px dashed #d5e3db}
+.detail p{margin:0 0 10px;font-size:15px}
+.address{gap:12px;font-size:13px;color:var(--muted);overflow-wrap:anywhere;margin:6px 0}
+.address button{font-size:13px;color:var(--green);flex:none}
+.address button:hover{text-decoration:underline}
+.address .icon{width:15px;height:15px}
+#summary{font-size:14px;color:var(--muted);margin:16px 0 38px}
+.empty{text-align:center;padding:46px 22px;border-top:1px solid var(--line)}
+.empty>.icon{width:33px;height:33px;color:var(--green)}
+h2{letter-spacing:-.5px;font-size:24px;margin:0}
+.empty h2{font-size:21px;margin:10px 0 5px}
+.empty p{max-width:490px;color:var(--muted);margin:0 auto 20px}
+dialog{color:var(--ink);width:min(92%,510px);border:none;border-radius:16px;padding:28px}
+dialog::backdrop{background:#0b2f29a6}
+dialog p{font-size:15px;color:#415b53}
+dialog p:last-child{margin-bottom:0}
+.rowhead{justify-content:space-between}
+.rowhead button{padding:6px}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+  .wrap{width:93%}
+  th,td{padding:0 14px}
+  .jurisdiction{gap:9px}
+  .sources th:nth-child(2){width:25%}
+  .sources th:last-child{width:49px}
+  .filters{grid-template-columns:minmax(0,1fr) 221px 190px;gap:10px}
+  select{font-size:14px}
+  .hero .wrap{min-height:205px}
+  .scene{width:54%;right:-6%}
+}
+@media(max-width:800px){
+  .filters{grid-template-columns:1fr 1fr;margin:17px 0}
+  .control:first-child{grid-column:span 2}
+  .meta{gap:12px}
+  #about{padding-left:12px}
+  .tabs{gap:20px}
+  .tabs button{font-size:14px;gap:6px}
+  .intro p{max-width:49vw}
+  .scene{width:57%}
+  .sources,.sources tbody,.sources td,.sources tr{display:block}
+  .sources thead{display:none}
+  .sources .expandable{position:relative;padding:15px 18px;border-top:1px solid var(--line)}
+  .sources .expandable:first-child{border:none}
+  .sources td{height:auto;border:none;padding:0}
+  .sources .detail td{padding:16px 18px}
+  .sources td:nth-child(2){margin:6px 0 9px;font-size:14px}
+  .sources td:last-child:not([colspan]){position:absolute;right:10px;top:13px}
+  .status{font-size:12px}
+  .address{align-items:start;flex-direction:column;gap:4px}
+  .holders th{font-size:10px;padding:5px;letter-spacing:.25px;overflow-wrap:anywhere}
+}
+@media(max-width:610px){
+  .wrap{width:91%}
+  header .wrap{height:60px}
+  .brand{font-size:18px;gap:8px}
+  .brand svg{width:31px}
+  .date,.tabs .icon,#export span{display:none}
+  #about{padding-left:0;border:none;font-size:13px;gap:6px}
+  .hero .wrap{display:block}
+  .intro{padding:26px 0 0}
+  .kicker{font-size:10px}
+  h1{font-size:7.6vw;margin:9px 0}
+  .intro p{max-width:100%;font-size:14px}
+  .scene{display:block;position:relative;width:min(96%,380px);margin:-3px 0 0 auto;right:-5%}
+  .bar{padding-top:0}
+  .tabs{gap:16px}
+  .tabs button{height:62px;font-size:13px;letter-spacing:-.2px}
+  .count{min-width:19px;font-size:12px}
+  #export{padding:8px}
+  .control:not(:first-child) .icon:not(.down){display:none}
+  select{padding:0 26px 0 10px;font-size:14px}
+  .control .down{right:8px}
+  input{font-size:16px}
+  .filters{grid-template-columns:1.1fr 1fr}
+  .jurisdiction{padding-right:24px;font-size:14px}
+  .abbr{min-width:42px;font-size:11px}
+  .sources .expandable{padding:14px}
+}
+@media(max-width:365px){
+  .tabs{gap:10px}
+  .tabs button{font-size:12px;gap:4px}
+  select{font-size:12px}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<defs>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.5" ry="3.3"/><path d="M3.5 5.5v13a8.5 3.3 0 0017 0v-13M3.5 12a8.5 3.3 0 0017 0"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2q0-5 7-5t7 5v2M16 3.5q6 3.5 0 7m2 4q4 1 4 6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="filter" viewBox="0 0 24 24"><path d="M3 6h10m4 0h4M3 18h4m4 0h10"/><circle cx="15" cy="6" r="2.2"/><circle cx="9" cy="18" r="2.2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</defs>
+</svg>
+<header><div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#113d35" stroke-width="2.1" stroke-linejoin="round">
+      <rect width="40" height="40" rx="10" fill="#abebbd" stroke="none"/>
+      <path d="M8 24Q8 13 17 11M23 11Q32 13 32 24M18 20l-1-10h6l-1 10M7 24H33V28Q20 31 7 28Z"/>
+    </svg>WHS Directory
+  </div>
+  <div class="meta">
+    <span class="date"><svg class="icon"><use href="#calendar"/></svg>Snapshot <time></time></span>
+    <button id="about"><svg class="icon"><use href="#info"/></svg>About this data</button>
+  </div>
+</div></header>
+<main>
+  <div class="hero"><div class="wrap">
+    <div class="intro">
+      <div class="kicker">State WHS registers</div>
+      <h1>Asbestos Removalists <span>AU</span></h1>
+      <p>No licence holder records were available in this snapshot.</p>
+    </div>
+    <svg class="scene" viewBox="0 0 610 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+  <pattern id="boards" width="10" height="7" patternUnits="userSpaceOnUse"><rect width="10" height="7" fill="#fffbea"/><path d="M0 7H10" stroke="#789e88" stroke-width="1.4"/></pattern>
+  <pattern id="iron" width="7" height="8" patternTransform="skewX(37)" patternUnits="userSpaceOnUse"><rect width="7" height="8" fill="#6caa95"/><path d="M1 0V8" stroke="#194d44" stroke-width="1.2"/><path d="M3 0V8" stroke="#c4e0bb"/></pattern>
+  <pattern id="palings" width="10" height="48" patternUnits="userSpaceOnUse" y="206"><path d="M.6 48V4L5 0l4.4 4v44" fill="#c7e1bd" stroke="#28594b" stroke-width="1.2"/></pattern>
+  <g id="window" stroke="#17483f" stroke-width="1.6"><path fill="#fffcea" d="M0 0h31v49H0z"/><path fill="#32695e" d="M4 4h23v41H4z"/><path stroke="#e6efd2" d="M15.5 4v41M4 25h23M4 14h23"/><path fill="#fffae7" d="M-3 47h37v4H-3z"/></g>
+  <g id="leaves">
+    <path d="M0 0q24 4 50 30M13 5q5 9 8 25M33 16l21 3" stroke="currentColor" stroke-width="1.6"/>
+    <path fill="currentColor" d="M0 0Q12 12 4 36Q7 24 0 16T0 0M9 4Q24 11 14 35Q15 20 9 4M15 6Q30 -1 46 9Q33 6 26 9T15 6M21 18Q35 28 23 52Q27 38 21 30T21 18M28 13Q41 22 35 44Q36 32 29 23T28 13M40 22Q54 27 48 54Q49 41 42 34T40 22M45 25Q68 30 72 47Q65 39 54 35T45 25M47 18Q68 14 79 31Q66 22 58 23T47 18"/>
+  </g>
+  <g id="gum">
+    <path fill="currentColor" d="M0 0q-4-41-1-64l-20-31-23-14 20 9-10-27 15 30 18 23-5-49 9-31-5 31 5 37 27-35 12-30-7 28 24-8-26 13-29 41q-4 18 0 31l30-33 9-21-6 22 25-7-29 12L5-39 13 0Z"/>
+    <use href="#leaves" transform="translate(-41 -109) scale(-.74 .74)"/><use href="#leaves" transform="translate(-47 -111) scale(.63)"/>
+    <use href="#leaves" transform="translate(-36 -128) scale(-.86 .86)"/><use href="#leaves" transform="translate(-39 -129) scale(.78)"/>
+    <use href="#leaves" transform="translate(3 -153) scale(-.92 .92)"/><use href="#leaves" transform="translate(-1 -155) scale(.92)"/>
+    <use href="#leaves" transform="translate(31 -144) scale(.86)"/><use href="#leaves" transform="translate(57 -131) scale(.88)"/><use href="#leaves" transform="translate(59 -132) scale(-.78 .78)"/>
+    <use href="#leaves" transform="translate(47 -106) scale(-.68 .68)"/><use href="#leaves" transform="translate(42 -105) scale(.81)"/>
+    <use href="#leaves" transform="translate(59 -85) scale(.62)"/><use href="#leaves" transform="translate(62 -86) scale(-.61 .61)"/>
+  </g>
+  <g id="bush" fill="currentColor"><path d="M-47 0q-7-14 7-16-1-15 18-11 2-18 15-12 6-23 20-9 12-5 14 11 21-5 16 15 15-3 16 22Z"/><path fill="none" stroke="#c2ddaf" d="M4 0 6-38M5-13l14-15m-14 6-9-8M-21 0l-1-18m1 11-8-7M31 0l4-22m-2 15 9-7"/></g>
+</defs>
+<circle cx="374" cy="101" r="77" fill="#ffcd69"/>
+<path fill="#fffef1" d="M77 91q4-9 26-9 17-31 39-11 17-4 23 10 26 0 28 10ZM407 59q6-10 20-9 7-18 21-12 21-20 33 8 20-1 26 13Z"/>
+<path stroke="#22554c" stroke-width="1.9" stroke-linecap="round" d="M222 53q8-1 13 6 4-8 14-9m-73 7q6 0 9 4 3-6 10-7m8-18q8-1 13 6 2-8 12-9"/>
+<path fill="#c3dfcd" d="M0 250Q101 154 220 159T455 142Q548 101 610 125Q735 155 810 250Z"/>
+<path fill="#98c5ad" d="M0 250Q82 189 214 197L444 212Q487 151 610 155Q703 170 755 250Z"/>
+<use href="#gum" color="#6da691" transform="translate(172 249) scale(.83)"/>
+<use href="#gum" color="#6da691" transform="translate(497 236) scale(-.74 .74)"/>
+<use href="#gum" color="#286957" transform="translate(538 247) scale(1.39)"/>
+<use href="#gum" color="#43836e" transform="translate(595 261) scale(-.88 .88)"/>
+<g stroke="#17483f" stroke-width="2" stroke-linejoin="round">
+  <path d="M211 145H474V250H211Z" fill="url(#boards)"/>
+  <path d="M212 150h262v36H212Z" fill="#659887"/>
+  <path d="M252 83H422L487 159H203Z" fill="url(#iron)"/>
+  <path d="M248 82H422L426 86H248Z" fill="#e0edce"/>
+  <path d="M347 101V61H369V123Z" fill="#ffe7b0"/><path d="M359 61H369V123L359 111Z" fill="#9aba99"/>
+  <path d="M344 58H372V65H344Z" fill="#fff7dc"/>
+  <use href="#window" x="417" y="180"/><use href="#window" x="333" y="180"/>
+  <path d="M377 183H406V250H377Z" fill="#276052"/><path fill="#b0d1bb" d="M383 189h17v24h-17z"/><path d="M391 189v24m-8-12h17"/>
+  <path d="M292 141H474L498 175H289Z" fill="url(#iron)"/>
+  <path fill="#fffbdf" d="M299 174H498V180H299Z"/>
+  <path fill="#fffce4" d="M465 180H472V250H465ZM317 180h7v70h-7z"/>
+  <path fill="#255747" d="M442 180H465V205Q459 186 442 180ZM324 180H347Q330 186 324 205Z"/>
+  <path d="M184 158 253 90 322 158V250H184Z" fill="url(#boards)"/>
+  <path fill="#9fc5a9" d="M184 155 253 90 322 155V168L253 104 184 168Z"/>
+  <path d="M163 160 253 77 342 160H326L253 93 180 160Z" fill="#fffbe4" stroke-width="2.5"/>
+  <path d="M192 158H313M241 131h24m-24 5h24m-24 5h24" stroke-width="3"/>
+  <use href="#window" x="206" y="175"/><use href="#window" x="238" y="175"/><use href="#window" x="270" y="175"/>
+  <path d="M198 166H308L317 181H189Z" fill="url(#iron)"/><path d="M189 181H317V185H189Z" fill="#fffbea"/>
+</g>
+<use href="#bush" color="#43836a" transform="translate(147 251) scale(1.2 1.32)"/>
+<use href="#bush" color="#34725b" transform="translate(508 251) scale(1.2 1.1)"/>
+<path d="M217 218H367M416 218H531M217 242H367M416 242H531" stroke="#265444" stroke-width="5"/>
+<path d="M210 205H370V250H210ZM410 205H540V250H410Z" fill="url(#palings)"/>
+<use href="#bush" color="#77a885" transform="translate(669 255) scale(.92 .73)"/>
+<use href="#bush" color="#368063" transform="translate(618 255) scale(1.1 1.3)"/>
+<use href="#bush" color="#23594c" transform="translate(559 255) scale(1.28)"/>
+<use href="#bush" color="#204f43" transform="translate(211 260) scale(1.25 .91)"/>
+<use href="#bush" color="#75a784" transform="translate(105 254) scale(.97 .73)"/>
+<use href="#bush" color="#46896d" transform="translate(301 258) scale(.9 .49)"/>
+</svg>
+
+  </div></div>
+  <section class="wrap" aria-label="Directory">
+    <div class="bar">
+      <div class="tabs" role="group" aria-label="Directory view">
+        <button id="sources" aria-pressed="true"><svg class="icon"><use href="#db"/></svg>Register sources <span class="count"></span></button>
+        <button id="holders" aria-pressed="false"><svg class="icon"><use href="#users"/></svg>Licence holders <span class="count"></span></button>
+      </div>
+      <button id="export" class="outline" title="Download filtered results as CSV" aria-label="Download CSV"><svg class="icon"><use href="#download"/></svg><span>Download CSV</span></button>
+    </div>
+    <div class="filters">
+      <label class="control"><svg class="icon"><use href="#search"/></svg><input id="query" type="search" autocomplete="off" aria-label="Search directory"></label>
+      <label class="control"><svg class="icon"><use href="#pin"/></svg>
+        <select id="state" aria-label="State or territory"><option value="">All states &amp; territories</option></select>
+        <svg class="icon down"><use href="#down"/></svg>
+      </label>
+      <label class="control"><svg class="icon"><use href="#filter"/></svg>
+        <select id="status" aria-label="Source status"></select>
+        <svg class="icon down"><use href="#down"/></svg>
+      </label>
+    </div>
+    <div class="results">
+      <table aria-label="Register sources"><thead></thead><tbody></tbody></table>
+      <div class="empty" hidden>
+        <svg class="icon"><use href="#search"/></svg>
+        <h2></h2><p></p><button class="outline"></button>
+      </div>
+    </div>
+    <p id="summary" role="status"></p>
+    <noscript>Enable JavaScript to view the register sources. The directory also includes an offline data.json file.</noscript>
+  </section>
+</main>
+<dialog aria-labelledby="helpTitle">
+  <div class="rowhead"><h2 id="helpTitle">About this data</h2><button aria-label="Close"><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+  <p>This independent directory covers Australian work health and safety (WHS) registers. The snapshot dated <time></time> includes eight sources across seven jurisdictions. No Northern Territory source was supplied.</p>
+  <p>Four sources were unavailable. The other four contain regulator homepages or catalogue information. None provides individual licence holders, licence numbers, classes or expiry dates.</p>
+  <p><strong>Zero records means no licences could be verified from these files.</strong> Licensed removalists may still operate in any of these jurisdictions. Check current licence details with the relevant regulator.</p>
+  <p>Expand a row to see what the source contained and copy its address. This page works offline and does not check for updates.</p>
+</dialog>
+<script id="directory" type="application/json">
+{
+  "title": "Asbestos Removalists AU (state WHS registers)",
+  "fetched_at": "2026-12-31T02:31:03+00:00",
+  "states": {
+    "ACT": "Australian Capital Territory",
+    "NSW": "New South Wales",
+    "NT": "Northern Territory",
+    "QLD": "Queensland",
+    "SA": "South Australia",
+    "TAS": "Tasmania",
+    "VIC": "Victoria",
+    "WA": "Western Australia"
+  },
+  "sources": [
+    {
+      "state": "ACT",
+      "label": "act_regulator",
+      "name": "WorkSafe ACT",
+      "url": "https://www.worksafe.act.gov.au/",
+      "usable": true,
+      "http_code": "200",
+      "status": "Homepage only",
+      "detail": "The WorkSafe ACT homepage links to asbestos licensing information. It contains no individual licence records."
+    },
+    {
+      "state": "NSW",
+      "label": "nsw_regulator",
+      "name": "SafeWork NSW",
+      "url": "https://www.safework.nsw.gov.au/licences-and-registrations/licensed-asbestos-removalists",
+      "usable": false,
+      "http_code": "404",
+      "status": "source unavailable (HTTP 404)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "NSW",
+      "label": "nsw_open_data",
+      "name": "NSW Open Data",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=asbestos&rows=5",
+      "usable": true,
+      "http_code": "200",
+      "status": "Catalogue only",
+      "detail": "The NSW catalogue lists the “Asbestos and Demolition” register. The catalogue describes the register but contains no individual licence records.",
+      "register_reference": "https://api.nsw.gov.au/Product/Index/31"
+    },
+    {
+      "state": "QLD",
+      "label": "qld_regulator",
+      "name": "WorkSafe Queensland",
+      "url": "https://www.worksafe.qld.gov.au/",
+      "usable": false,
+      "http_code": "403",
+      "status": "source unavailable (HTTP 403)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "SA",
+      "label": "sa_regulator",
+      "name": "SafeWork SA",
+      "url": "https://www.safework.sa.gov.au/",
+      "usable": true,
+      "http_code": "200",
+      "status": "Partial homepage",
+      "detail": "Only the first 200,000 of 349,822 bytes of the SafeWork SA homepage were saved. This portion contains no individual licence records."
+    },
+    {
+      "state": "TAS",
+      "label": "tas_regulator",
+      "name": "WorkSafe Tasmania",
+      "url": "https://worksafe.tas.gov.au/",
+      "usable": false,
+      "http_code": "403",
+      "status": "source unavailable (HTTP 403)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "VIC",
+      "label": "vic_regulator",
+      "name": "WorkSafe Victoria",
+      "url": "https://www.worksafe.vic.gov.au/asbestos-licensing",
+      "usable": false,
+      "http_code": "404",
+      "status": "source unavailable (HTTP 404)",
+      "detail": "The regulator page was unavailable when this snapshot was taken. Current licence details could not be checked."
+    },
+    {
+      "state": "WA",
+      "label": "wa_regulator",
+      "name": "WorkSafe WA",
+      "url": "https://www.commerce.wa.gov.au/worksafe",
+      "usable": true,
+      "http_code": "200",
+      "status": "Homepage only",
+      "detail": "The WorkSafe WA homepage links to asbestos information and licence applications. It contains no individual licence records."
+    }
+  ],
+  "licence_fields": [
+    "state",
+    "licence_holder",
+    "licence_number",
+    "class",
+    "expiry"
+  ],
+  "licences": []
+}
+</script>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const data = JSON.parse($('#directory').textContent);
+const query = $('#query'), state = $('#state'), statusFilter = $('#status');
+const sourceTab = $('#sources'), holderTab = $('#holders'), download = $('#export');
+const table = $('table'), empty = $('.empty'), dialog = $('dialog');
+const coverage = [...data.sources];
+for (const [code, name] of Object.entries(data.states)) {
+  state.add(new Option(name, code));
+  if (!coverage.some(row => row.state === code)) {
+    coverage.push({state:code, name:'—', status:'No source supplied',
+      detail:'The snapshot contains no source for ' + name + '. Licence coverage is unknown.'});
+  }
+}
+for (const time of document.querySelectorAll('time')) {
+  time.dateTime = data.fetched_at;
+  time.textContent = new Date(data.fetched_at).toLocaleDateString('en-AU',
+    {day:'numeric',month:'short',year:'numeric',timeZone:'Australia/Adelaide'});
+}
+const compact = window.matchMedia && window.matchMedia('(max-width: 480px)');
+function sizeLabels() {
+  state.options[0].text = compact?.matches ? 'State / territory' : 'All states & territories';
+  for (const opt of Array.from(state.options).slice(1)) {
+    opt.text = compact?.matches ? opt.value : data.states[opt.value];
+  }
+}
+sizeLabels();
+compact?.addEventListener('change', sizeLabels);
+$('#about').onclick = () => dialog.showModal();
+$('dialog button').onclick = () => dialog.close();
+dialog.onclick = e => {
+  const r = dialog.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
+};
+$('#sources .count').textContent = data.sources.length;
+$('#holders .count').textContent = data.licences.length;
+let showSources, visible, direction = 1;
+const icon = id => '<svg class="icon" aria-hidden="true"><use href="#'+id+'"/></svg>';
+const stateName = r => data.states[r.state];
+
+function chooseView(sources) {
+  showSources = sources;
+  sourceTab.setAttribute('aria-pressed', sources);
+  holderTab.setAttribute('aria-pressed', !sources);
+  query.value = '';
+  query.disabled = !sources && !data.licences.length;
+  query.placeholder = sources ? 'Search by state, territory or source' : 'Search by licence holder or number';
+  statusFilter.setAttribute('aria-label', sources ? 'Source status' : 'Licence class');
+  statusFilter.replaceChildren(new Option(sources ? 'All statuses' : 'All classes',''));
+  const values = sources ? coverage.map(r=>r.status) : data.licences.map(r=>r.class);
+  for (const value of new Set(values)) statusFilter.add(new Option(value,value));
+  statusFilter.disabled = !values.length;
+  table.className = sources ? 'sources' : 'holders';
+  table.setAttribute('aria-label',sources ? 'Register sources' : 'Licence holders');
+  const titles = sources ? ['Register source','Source status',''] : ['Licence holder','Licence number','Class','Expiry'];
+  $('thead').innerHTML = '<tr><th scope="col"><button>State / Territory '+icon('arrow')+'</button></th>'+
+    titles.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr>';
+  $('th button').onclick = () => {direction *= -1; render()};
+  render();
+}
+
+function address(cell, label, url) {
+  const line = document.createElement('div');
+  line.className = 'address';
+  const text = document.createElement('span');
+  text.textContent = label + ' ' + url;
+  const copy = document.createElement('button');
+  copy.innerHTML = icon('copy') + 'Copy URL';
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      copy.textContent = 'Copied';
+    } catch {
+      const range = new Range();
+      range.selectNodeContents(text);
+      range.setStart(text.firstChild,label.length+1);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      copy.textContent = 'URL selected';
+    }
+    setTimeout(()=>copy.innerHTML=icon('copy')+'Copy URL',2000);
+  };
+  line.append(text, copy);
+  cell.append(line);
+}
+
+function addRow(r, index) {
+  const row = $('tbody').insertRow();
+  const location = document.createElement('div');
+  location.className = 'jurisdiction';
+  const code = document.createElement('span');
+  code.className = 'abbr';
+  code.textContent = r.state;
+  location.append(code,stateName(r));
+  row.insertCell().append(location);
+  if (!showSources) {
+    for (const key of data.licence_fields.slice(1)) row.insertCell().textContent = r[key];
+    return;
+  }
+  row.className = 'expandable';
+  row.insertCell().textContent = r.name;
+  const badge = document.createElement('span');
+  badge.className = 'status' + (r.usable ? '' : r.label ? ' unavailable' : ' missing');
+  badge.textContent = r.status;
+  row.insertCell().append(badge);
+  const button = document.createElement('button');
+  button.className = 'more';
+  button.innerHTML = icon('down');
+  button.setAttribute('aria-label', 'Details for ' + (r.label ? r.name : stateName(r)));
+  button.setAttribute('aria-expanded', 'false');
+  row.insertCell().append(button);
+  const detail = $('tbody').insertRow();
+  detail.id = 'detail-' + index;
+  detail.className = 'detail';
+  detail.hidden = true;
+  button.setAttribute('aria-controls', detail.id);
+  const cell = detail.insertCell();
+  cell.colSpan = 4;
+  const note = document.createElement('p');
+  note.textContent = r.detail;
+  cell.append(note);
+  if (r.url) address(cell,'Source',r.url);
+  if (r.register_reference) address(cell,'Register catalogue link',r.register_reference);
+  row.onclick = () => {
+    detail.hidden = !detail.hidden;
+    row.classList.toggle('open', !detail.hidden);
+    button.setAttribute('aria-expanded', !detail.hidden);
+  };
+}
+
+function render() {
+  const term = query.value.trim().toLowerCase();
+  visible = (showSources ? coverage : data.licences).filter(r => {
+    const search = [r.state,stateName(r),...(showSources ? [r.name] : [r.licence_holder,r.licence_number])];
+    return (!state.value || state.value === r.state) &&
+      (!statusFilter.value || statusFilter.value === (showSources ? r.status : r.class)) &&
+      search.some(s => s.toLowerCase().includes(term));
+  }).sort((a,b)=>direction*stateName(a).localeCompare(stateName(b),'en-AU'));
+  $('th').setAttribute('aria-sort', direction === 1 ? 'ascending' : 'descending');
+  $('tbody').replaceChildren();
+  visible.forEach(addRow);
+  download.disabled = !visible.length;
+  empty.hidden = !!visible.length;
+  $('.empty h2').textContent = showSources ? 'No matching sources' : 'No licence records in this snapshot';
+  $('.empty p').textContent = showSources ? 'Try a different search or clear your filters.' :
+    'The supplied sources contain no individual licences. The number of licensed removalists is unknown.';
+  $('.empty button').textContent = showSources ? 'Clear filters' : 'View register sources';
+  const count = visible.filter(r=>r.label).length;
+  const states = new Set(visible.map(r=>r.state)).size;
+  $('#summary').textContent = showSources ?
+    count+' source'+(count===1?'':'s')+' · '+states+' jurisdiction'+(states===1?'':'s')+' shown' :
+    visible.length+' licence holders shown';
+}
+$('.empty button').onclick = () => {
+  if (showSources) state.value = '';
+  chooseView(true);
+  query.focus();
+};
+sourceTab.onclick = () => {if (!showSources) chooseView(true)};
+holderTab.onclick = () => {if (showSources) chooseView(false)};
+query.oninput = state.onchange = statusFilter.onchange = render;
+download.onclick = () => {
+  const fields = showSources ? ['state','name','status','http_code','url','detail','register_reference'] : data.licence_fields;
+  const rows = [fields,...visible.map(r=>fields.map(k=>r[k] ?? ''))];
+  const csv = rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\uFEFF',csv], {type:'text/csv;charset=utf-8'}));
+  a.download = (showSources?'register-sources-':'licence-holders-') + data.fetched_at.slice(0,10) + '.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+chooseView(true);
+</script>
+</body>
+</html>

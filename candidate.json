@@ -1,0 +1,10 @@
+{
+  "commit": "9fa3cc8f72e14f5c7be790bf4c2b77f411a600cb",
+  "artifact": "index.html",
+  "sha256": "34c1f178cb467809fe05fa09845b99cbff4cff9c404d1a0d67f99cd2b94ab51a",
+  "build_cmd": "test -s index.html && test -s data.json",
+  "test_cmd": "python3 -c 'import json,hashlib,pathlib\nread=pathlib.Path\npage=read(\"index.html\").read_bytes()\ndata=json.loads(read(\"data.json\").read_bytes())\nassert hashlib.sha256(page).hexdigest()==\"34c1f178cb467809fe05fa09845b99cbff4cff9c404d1a0d67f99cd2b94ab51a\"\nassert data==json.loads(page.split(b'\"'\"'<script id=\"directory\" type=\"application/json\">'\"'\"')[1].split(b\"</script>\")[0])\nassert len(data[\"states\"])==8 and len(data[\"sources\"])==8 and data[\"licences\"]==[]\nassert sum(not s[\"usable\"] for s in data[\"sources\"])==4\nfor s in data[\"sources\"]:\n if not s[\"usable\"]: assert s[\"status\"]==\"source unavailable (HTTP \"+s[\"http_code\"]+\")\"\n'",
+  "deploy_cmd": "mkdir site && cp index.html data.json site/",
+  "probe_cmd": "cmp index.html site/index.html && cmp data.json site/data.json",
+  "restore_cmd": "cmp index.html site/index.html && cmp data.json site/data.json && mv -T site \"$(mktemp -d ./site-withdrawn.XXXXXXXX)\""
+}

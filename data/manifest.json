@@ -1,0 +1,87 @@
+{
+  "idea": "PL-20261231-15",
+  "title": "Asbestos Removalists AU (state WHS registers)",
+  "batch_idea": "9",
+  "fetched_at": "2026-12-31T02:31:03+00:00",
+  "fetcher": "loop-host",
+  "sources": [
+    {
+      "label": "nsw_regulator",
+      "url": "https://www.safework.nsw.gov.au/licences-and-registrations/licensed-asbestos-removalists",
+      "http_code": "404",
+      "bytes": 147920,
+      "sha256": "f1802b43eca5ddcc622e6840522f26d6cc4207bd3610714e9a979cd14303a6f6",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    {
+      "label": "vic_regulator",
+      "url": "https://www.worksafe.vic.gov.au/asbestos-licensing",
+      "http_code": "404",
+      "bytes": 371905,
+      "sha256": "6b283a1e58048ff03d0869af8157890476fcee7a728d5faa0d3880ee315a9714",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    {
+      "label": "qld_regulator",
+      "url": "https://www.worksafe.qld.gov.au/",
+      "http_code": "403",
+      "bytes": 5064,
+      "sha256": "6574997d50e9b1b8b86c8adb3333c654b8fcc5d2c549926cc7c615cb15695f44",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    {
+      "label": "sa_regulator",
+      "url": "https://www.safework.sa.gov.au/",
+      "http_code": "200",
+      "bytes": 349822,
+      "sha256": "1d4cc69beec7dc51c5dc9dcf40ae0a3806c7467b9aec83302329422a8c24ebfe",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-15/data/sa_regulator.bin",
+      "stored_bytes": 200000
+    },
+    {
+      "label": "wa_regulator",
+      "url": "https://www.commerce.wa.gov.au/worksafe",
+      "http_code": "200",
+      "bytes": 159513,
+      "sha256": "483907ca0f7f390b85c6d77acc1b3531c18ae6dbb1269354cb0f1b30bfe52c46",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-15/data/wa_regulator.bin",
+      "stored_bytes": 159513
+    },
+    {
+      "label": "tas_regulator",
+      "url": "https://worksafe.tas.gov.au/",
+      "http_code": "403",
+      "bytes": 5047,
+      "sha256": "2ce8bcbcca79c45df4bb1c4999f0dc79547254629685996246d0e2ab0ce48d1a",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    {
+      "label": "act_regulator",
+      "url": "https://www.worksafe.act.gov.au/",
+      "http_code": "200",
+      "bytes": 112927,
+      "sha256": "b3dbf303400c5f9f4819f55ae84b5116712af90f7077780f9151d5d022e7df0b",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-15/data/act_regulator.bin",
+      "stored_bytes": 112927
+    },
+    {
+      "label": "nsw_open_data",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=asbestos&rows=5",
+      "http_code": "200",
+      "bytes": 19557,
+      "sha256": "137d35eb8655f85d6b4613d066e7a33f77cce79ec3750710adc287338fd73955",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-15/data/nsw_open_data.bin",
+      "stored_bytes": 19557
+    }
+  ],
+  "usable_count": 4,
+  "total": 8
+}

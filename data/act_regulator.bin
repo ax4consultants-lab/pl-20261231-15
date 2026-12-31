@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FJ3TMJ969C"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-FJ3TMJ969C');
+    </script>
+    <!-- content square/hotjar tracking -->
+    <script src="https://t.contentsquare.net/uxa/b6568a8e5def0.js"></script>
+
+    <!-- Global Vars -->
+    
+    <!-- Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+<!-- WorkSafe ACT Functionality Schema //-->
+
+<!-- Functionality Schema //-->
+<meta name="sectionSplashbackImage" content="1635789" />
+<meta name="showExploreMore" content="false" />
+<meta name="showInitiatives" content="true" />
+<meta name="showAcknowledgementOfCountry" content="true" />
+<meta name="showQuickExitButton" content="false" />
+
+<!-- WorkSafe ACT Metadata Schema //-->
+
+<!-- Global Default Metadata //-->
+<meta name="dcterms.title" content="Home" />
+<meta name="dcterms.creator" content="ACT Government" />
+<meta name="dcterms.created" content="2020-09-29 15:29:55" />
+<meta name="dcterms.modified" content="2021-10-15 09:45:06" />
+<meta name="dcterms.issued" content="2020-10-01 09:03:10" />
+<meta name="dcterms.format" content="HTML" />
+<meta name="dcterms.identifier" content="https://www.worksafe.act.gov.au/Home" />
+<meta name="robots" content="index,follow" />
+
+    <title>Home - WorkSafe ACT</title>
+
+    <!-- CSS -->
+    <link href="https://www.worksafe.act.gov.au/__data/assets/css_file/0006/1635216/bootstrap.min.css" rel="stylesheet"> <!-- Bootstrap -->
+    <link href="https://www.worksafe.act.gov.au/design/design/css/fonts/fontawesome-all.css" rel="stylesheet"> <!-- Font Awesome -->
+    <link href="https://www.worksafe.act.gov.au/__data/assets/css_file/0004/1635223/fortawesome-96616.css" rel="stylesheet"> <!-- Fort Awesome -->
+    <link href="https://www.worksafe.act.gov.au/__data/assets/css_file/0009/1635219/mmenu.css" rel="stylesheet"> <!-- MMenu -->
+    <link href="https://www.worksafe.act.gov.au/__data/assets/css_file/0019/1635220/slick.css" rel="stylesheet"> <!-- Slick -->
+    <link href="https://www.worksafe.act.gov.au/design/design/css/slick-theme2.css" rel="stylesheet"> <!-- Slick-Theme -->
+    <link href="https://www.worksafe.act.gov.au/__data/assets/css_file/0007/1696273/datatables.css" rel="stylesheet"> <!-- DataTables -->
+    <link href="https://www.worksafe.act.gov.au/design/design/css/actgov-shared-styles.css" rel="stylesheet"> <!-- ACTGov Shared Styles CSS -->
+    <link href="https://www.worksafe.act.gov.au/design/design/css/custom2.css" rel="stylesheet"> <!-- Custom CSS -->
+    <link rel="icon" type="image/x-icon" href="https://www.worksafe.act.gov.au/__data/assets/image/0004/1635475/favicon.png">
+  
+<!--
+  Running Squiz Matrix
+  Developed by Squiz - http://www.squiz.net
+  Squiz, Squiz Matrix, MySource, MySource Matrix and Squiz.net are registered Trademarks of Squiz Pty Ltd
+  Page generated: 31 December 2026 13:28:49
+-->
+
+
+</head>
+         
+  <body id="pageBody" class="
+">
+        
+         
+   <div id="main-nav-wrapper"> <!-- Nav Wrapper for MMenu --> 
+    <main role="main">
+        <!-- Begin Header -->
+<header id="header" class="row header">
+    <div class="col-12 order-1 shortcuts right">
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe">Notify</a>
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media">News</a>
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/data">Data</a>
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/careers">Careers</a>
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/about-worksafe-act">About</a>
+        <a class="btn btn-tertiary" href="https://www.worksafe.act.gov.au/contact-us">Contact</a>
+        <a class="btn btn-tertiary" href="https://www.portal.worksafe.act.gov.au/s/" target="_blank">Business Portal</a>
+        <div id="googleTranslateContainer" class="googleTranslateContainer">
+            <div id="google_translate_element"></div>
+            <script>
+                function googleTranslateElementInit() {
+                    new google.translate.TranslateElement({
+                        pageLanguage: 'en'
+                    }, 'google_translate_element');
+                }
+            </script>
+        </div>
+        <a class="btn btn-tertiary openMenu" href="">Menu</a>
+    </div>
+    <div class="col-12 order-2 logo center">
+        <a class="btn btn-tertiary unstyled" href="https://www.worksafe.act.gov.au/Home" title="Link to homepage"><img class="img-fluid" src="https://www.worksafe.act.gov.au/__data/assets/image/0004/1635727/WorkSafeACTLogo-WithTagline.png" alt="WorkSafe ACT Logo"></a>  
+    </div>
+    
+    <div class="col-12 order-3 sectionSplashback">
+      <img src="https://www.worksafe.act.gov.au/__data/assets/image/0012/1635789/Splashback-Home.jpg" alt="background image">
+      <div class="embeddedGlobalSearch offset-lg-1 col-xl-10 col-md-10  offset-xl-1 pl-0 pr-0 pl-md-3 pr-md-3"><form action="/search" method="get" class="embeddedGlobalSearchForm search-form form-inline">
+    <input id="embeddedGlobalSearchField" name="query" class="embeddedGlobalSearchField form-control" type="text" placeholder="Search WorkSafe ACT ..." aria-label="Search" onkeydown="if (event.keyCode == 13) {document.getElementById('btnEmbeddedGlobalSearch').click();}" autocomplete="off"/>
+    <button id="btnEmbeddedGlobalSearch" class="btn btn-search" name="Global search button" aria-label="Global search button" title="Global search button" onclick="javascript:form.submit();" type="button"><i class="fas fa-search"></i></button>
+</form>
+      </div>
+    </div>
+</header> 
+<!-- End Header --> <!-- Header -->
+             <!-- WorkSafe ACT Notification -->
+        
+      <div class="container-fluid">
+        <div class="row contents"> <!-- Begin Page Contents -->
+             <!-- Begin Breadcrumb -->
+                        <!-- End Breadcrumb -->
+            
+            <!-- Begin Left Column -->
+            <div id="leftColumn">
+            </div>
+            <!-- End Left Column -->
+            
+            <!-- Begin Middle Column -->
+            <div id="middleColumn" class="col-12 no-padding order-2">
+                <div id="subpageContents" class="subpageContents d-none"> <!-- Begin Subpage Contents -->
+                   <!-- Begin Page Heading -->
+                    
+                    <!-- End Page Heading -->   
+                    <div class="col-12 col-lg-10 offset-lg-1">
+    <div class="row tile-grid spotlightTilesContainer">
+        <a href=
+    "
+        https://www.worksafe.act.gov.au/events
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Events</span>
+        </div>
+    </div>
+</a><a href=
+    "
+        https://www.worksafe.act.gov.au/health-and-safety-portal
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Health and safety advice</span>
+        </div>
+    </div>
+</a><a href=
+    "
+        https://www.worksafe.act.gov.au/laws-and-compliance
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Legislation</span>
+        </div>
+    </div>
+</a><a href=
+    "
+        https://www.worksafe.act.gov.au/workers-compensation
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Workers compensation</span>
+        </div>
+    </div>
+</a><a href=
+    "
+        https://www.worksafe.act.gov.au/licensing-and-registration
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Licensing and registration</span>
+        </div>
+    </div>
+</a><a href=
+    "
+        https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts
+    "
+    
+    
+>
+    <div class="tile block content-center compressed non-hoverable">
+        <div class="content">
+            <span class="title text-semi-bold text-grey">Safety alerts and advice</span>
+        </div>
+    </div>
+</a>
+
+
+
+ <!-- Spotlight Tiles Asset Listing -->
+    </div>
+</div>
+
+<div class="homepageSlider" id="homepageSlider">
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/health-and-safety-representative-toolkit
+        "
+        
+        
+>
+    <img src="https://www.worksafe.act.gov.au/__data/assets/image/0008/3135680/hsr-toolkit-banner.png" alt="">
+</a><a href=
+        "
+            https://www.portal.worksafe.act.gov.au/s/
+        "
+        
+        
+>
+    <img src="https://www.worksafe.act.gov.au/__data/assets/image/0008/2835926/busines-portal-banners.png" alt="">
+</a><a href=
+        "
+            https://www.worksafe.act.gov.au/licensing-and-registration/labour-hire-licensing/new-labour-hire-licensing-system
+        "
+        
+        
+>
+    <img src="https://www.worksafe.act.gov.au/__data/assets/image/0004/2876773/lhl-banner-1.png" alt="">
+</a><a href=
+        "
+            https://www.worksafe.act.gov.au/data/compliance-and-enforcement-data
+        "
+        
+        
+>
+    <img src="https://www.worksafe.act.gov.au/__data/assets/image/0004/1989391/Compliance-and-enforcement-stats.png" alt="Picture with bar graph and pie chart and compliance and enforcement data snapshot written over it. ">
+</a>
+
+
+
+ <!-- Homepage Slideshow Asset Listing -->
+</div>
+
+<div class="col-md-10 offset-md-1 pt-5">
+    
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        $('#homepageSlider').slick({
+            autoplay: true,
+            fade: true,
+            autoplaySpeed: 5000
+        });
+    });
+</script> <!-- Subpage body -->
+                    <!-- Begin Explore More Section -->
+                                              <div id="exploreMore" class="exploreMore"><p>More information:</p>
+<ul><li><a href="https://www.worksafe.act.gov.au/404-page-not-found">404 - Page Not Found</a></li><li><a href="https://www.worksafe.act.gov.au/about-worksafe-act">About WorkSafe ACT</a></li><li><a href="https://www.worksafe.act.gov.au/accessibility">Accessibility</a></li><li><a href="https://www.worksafe.act.gov.au/careers">Careers at WorkSafe ACT</a></li><li><a href="https://www.worksafe.act.gov.au/contact-us">Contact Us</a></li><li><a href="https://www.worksafe.act.gov.au/copyright">Copyright</a></li><li><a href="https://www.worksafe.act.gov.au/data">Data</a></li><li><a href="https://www.worksafe.act.gov.au/disclaimer">Disclaimer</a></li><li><a href="https://www.worksafe.act.gov.au/events">Events</a></li><li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal">Health and safety advice</a></li><li><a href="https://www.worksafe.act.gov.au/Home">Home</a></li><li><a href="https://www.worksafe.act.gov.au/initiatives">Initiatives</a></li><li><a href="https://www.worksafe.act.gov.au/languages">Languages</a></li><li><a href="https://www.worksafe.act.gov.au/laws-and-compliance">Legislation</a></li><li><a href="https://www.worksafe.act.gov.au/licensing-and-registration">Licensing and registration</a></li><li><a href="https://www.worksafe.act.gov.au/privacy">Privacy</a></li><li><a href="https://www.worksafe.act.gov.au/search">Search</a></li><li><a href="https://www.worksafe.act.gov.au/workers-compensation">Workers&#039; compensation</a></li><li><a href="https://www.worksafe.act.gov.au/young-workers-portal">Young Workers</a></li></ul></div>
+                        
+                    <!-- End Explore More Section -->
+                </div><!-- End Subpage Contents -->
+            </div>
+            <!-- End Middle Column -->
+            
+            <!-- Begin Right Column (navigation) -->
+           <div id="rightColumn" class="col-md-2 order-md-2">
+             <!-- Content to display at the top of the column --> 
+            <nav id="main-nav">
+                   <a type="button" class="closeMenu" aria-label="Close Menu" href=""></a>
+                   </form>  
+                    														        
+                    <ul>
+                                                    <li>
+                                <a href="https://www.worksafe.act.gov.au/Home">Home</a>
+                                																		                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/events">Events</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/__data/assets/pdf_file/0011/2979191/Construction-Breakfast-Q-and-A.pdf">Construction-Breakfast-Q-and-A.pdf</a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal">Health and safety advice</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety">Managing safety</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/safe-work-method-statements">Safe Work Method Statements</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/workplace-rights-and-responsibilities">Workplace rights and responsibilities</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/right-to-refuse-to-do-unsafe-work">Right to refuse to do unsafe work</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/failure-to-comply-with-a-safety-duty">Failure to comply with a safety duty</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/risk-management">Risk management</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/safety-management-safe-steps">Safety management - SAFE steps</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/record-keeping">Record keeping</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/personal-protective-equipment">Personal protective equipment</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/worker-representation-and-consultation">Worker representation and consultation</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/role-of-work-health-and-safety-inspectors">Role of work health and safety inspectors</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/signage">Signage</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/electrical-equipment">Electrical equipment</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/accidents,-incidents,-first-aid-and-emergency-preparedness">Accidents, incidents, first aid and emergency preparedness</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/safety-inspections">Safety inspections</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/health-and-safety-representative-toolkit">Health and Safety Representative Toolkit</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/working-alone">Working alone</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/smoking-in-the-workplace">Smoking in the workplace</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/managing-safety/hierarchy-of-controls">Hierarchy of controls</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe">Notify WorkSafe ACT</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe/incident-notification-and-investigation">Incident notification and investigation</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe/preservation-of-incident-sites">Preserving a site</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe/report-a-workplace-concern">Report a Workplace Concern</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe/demolition-notification">Do we need to notify WorkSafe ACT about demolition work?</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts">Safety Alerts and Advice</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/worker-seriously-injured-while-welding3">Working safely with items of plant</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/worker-seriously-injured-while-welding">Worker seriously injured while welding</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/crane-dislodges-in-belconnen-skyline">Crane dislodges in Belconnen skyline</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/collapse-of-steel-formwork">Collapse of steel formwork</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/residential-construction-working-at-heights">Residential construction - Working at heights</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/earth-leakage-circuit-breaker-fire">Earth leakage circuit breaker - Fire</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/power-tool-and-manual-handling">Power tool and manual handling</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/potential-for-dangerous-scaffolding-collapse">Potential for dangerous scaffolding collapse</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/construction-site-fire">Construction site fire</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/overhead-electrical-risks">Overhead electrical risks</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/precast-panel-structure">Precast panel structure</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/formwork-collapse">Formwork collapse</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/crane-incidents">Crane incidents</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/extreme-weather-events-impacting-scaffolding">Extreme weather events impacting scaffolding</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/precast-panel-falling-from-structure">Precast panel falling from structure</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/food-mincingslicing-machinery">Food mincing/slicing machinery</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/heavy-vehicle-tyre-inflation">Heavy vehicle tyre inflation</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/inspection-and-maintenance-of-skip-bins">Inspection and maintenance of skip bins</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/asbestos-in-bunsen-burner-gauze-mats">Asbestos in bunsen burner gauze mats</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/gas-explosion">Gas explosion</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/underground-cable-identification">Underground cable identification</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/working-on-and-operating-electrical-installations-or-equipment">Working on and operating electrical installations or equipment</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/scaffolding-safety">Scaffolding safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/power-tool-safety">Power tool safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/working-on-electrical-meters">Working on electrical meters</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/unflued-gas-heaters-and-your-health">Unflued gas heaters and your health</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/disposal-of-clinical-waste-sharps-and-needles">Disposal of clinical waste - Sharps and needles</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/aerosol-can-safety">Aerosol can safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/basic-electrical-safety-on-construction-sites">Basic electrical safety on construction sites</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/electrical-incident">Electrical incident</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/power-leads-and-electrical-appliances">Power leads and electrical appliances</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/forklift-safety">Forklift safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/heavy-vehicle-safety">Heavy vehicle safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/crane-safety">Crane safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/faulty-electrical-equipment">Faulty electrical equipment</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/construction-and-covid">Mobile plant safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/commercial-construction-to-reopen">Large-scale construction to reopen </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/site-security">Site security</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/electrical-safety">Electrical Safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/falling-objects">Falling Objects</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/roof-trusses">Roof Trusses</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/providing-information-to-health-and-safety-representatives">Providing Information to Health and Safety Representatives</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/changes-to-chemical-classifications-and-labelling-under-ghs-7">Changes to Chemical Classifications and Labelling under GHS 7</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/power-cable-strike-during-excavation">Power cable strike during excavation</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/scaffolding-falls-from-height">Scaffolding - Falls from Height</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/silica-and-silicosis">Silica and Silicosis</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/health-monitoring-when-working-with-crystalline-silica">Health monitoring when working with crystalline silica</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/lithium-ion-battery-explosion">Lithium-ion Battery Explosion</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/sexual-harassment-responsibilities-under-the-whs-act">Sexual Harassment: responsibilities under the WHS Act</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/isolated-and-remote-work">Risk Managing the Hazard &#039;Isolated and Remote Work&#039;</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/pcbus-primary-duty-of-care">PCBU&#039;s Primary Duty of Care</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/site-security-clean-up,-pack-up-and-make-safe">Site Security: Clean up, pack up and make safe </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/fines-for-pcbus-failing-to-meet-silica-training-requirements">Fines for PCBUs Failing to Meet Silica Training Requirements</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/sexual-assault-is-a-notifiable-incident">Sexual Assault is a Notifiable Incident</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/high-low-lifts">High-Low Lifts</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/silica-in-safe-work-method-statements">Silica in Safe Work Method Statements</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/it-pays-to-be-safe-in-construction">It pays to be safe in Construction</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/vulnerable-workers-in-hospitality-and-retail">Vulnerable Workers in Hospitality and Retail </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/electrical-safety2">Inspectors seeing too many incidents relating to electrical safety  </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/conducting-whs-investigations-into-psychosocial-hazards">Conducting WHS investigations into psychosocial hazards</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/take-a-step-back-and-think-about-your-real-priorities">Take a step back and think about your real priorities</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/it-is-the-responsibility-of-pcbus-to-identify-and-remove-asbestos-before-starting-residential-renovations">It is the responsibility of PCBUs to identify and remove asbestos before starting residential renovations </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/worksafe-act-launching-new-hsr-network">WorkSafe ACT launching new HSR network </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/intelligence-led-campaign-construction">Intelligence Led Campaign - Construction</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/business-portal-launch">Business Portal Launch</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/reinstallation-of-engineered-stone-exemption">Exemption to allow the re-installation of existing engineered stone benchtops, panels or slabs </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/worksafe-act-website-translated-in-over-100-languages">WorkSafe ACT Website Translated in Over 100 Languages</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/sexual-assault-incident-definition-guidance">Sexual Assault incident definition guidance</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/labour-hire-licence-fee-increase">Labour Hire Licence Application Fee Increase</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/rooftop-solar-installation-work">Rooftop solar installation work</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/asbestos-contamination-confirmed-in-coloured-sand-product">Asbestos contamination confirmed in coloured sand product</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/update-asbestos-contamination-confirmed-in-coloured-sand-product">Update: Asbestos contamination confirmed in coloured sand product </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/strata-and-property-managaement">Strata and Property Management</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/incident-notification-amendments">Incident Notification amendments  </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/traffic-management-for-truck-mounted-concrete-booms">Traffic management for truck-mounted concrete booms </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/truck-mounted-mobile-concrete-placing-boom-maintenance">Truck-mounted concrete boom maintenance</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/asbestos-campaign">National Asbestos Awareness Campaign</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/low-height-falls-still-carry-high-risk">Low height falls still carry high risk </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/safety-processes-must-be-followed,-not-just-documented">Safety processes must be followed, not just documented </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/preventing-unauthorised-access-to-construction-sites">Preventing Unauthorised Access to Construction Sites</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/supporting-workers-who-menstruate">Supporting workers who menstruate </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/health-and-safety-representative-networking-event">Health and Safety Representative Networking Event</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/reduction-in-workplace-exposure-standards-for-aluminium-welding-fumes">Reduction in workplace exposure standards for aluminium welding fumes</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/new-guidance-on-managing-workplace-exposure-to-airborne-contaminants"> New guidance on managing workplace exposure to airborne contaminants</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/repetitive-and-strenuous-work-and-falls-continue-to-drive-workers-compensation-claims-in-act-small-businesses">Repetitive and strenuous work and falls continue to drive workers’ compensation claims in ACT small businesses</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/work-related-harassment-and-bullying-remain-a-significant-psychosocial-hazard-in-act-workplaces">Work-related harassment and bullying remain a significant psychosocial hazard in ACT workplaces</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/falls-from-height-remains-a-significant-cause-of-workplace-injury-in-the-act">Falls from height remains a significant cause of workplace injury in the ACT</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/musculoskeletal-disorders-continue-to-be-a-major-cause-of-workers-compensation-claims-in-the-act">Musculoskeletal disorders continue to be a major cause of workers’ compensation claims in the ACT</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/new-workplace-exposure-limits-start-on-1-december-2026,-are-you-ready">New workplace exposure limits start on 1 December 2026, are you ready?</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/national-asbestos-awareness-week">National Asbestos Awareness Week</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/plan-for-heat-and-uv-risks-this-summer">Plan for heat and UV risks this summer</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/new-workplace-exposure-limits-for-airborne-contaminants-commence">New workplace exposure limits for airborne contaminants commence</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/secure-construction-sites-before-the-holiday-shutdown">Secure construction sites before the holiday shutdown</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics">Safety topics</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances">Dangerous goods and hazardous substances</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/psychosocial-hazards">Psychosocial hazards</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/new-and-vulnerable-workers">New and vulnerable workers</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/sex-work">Sex Work</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/safety-advice">Safety advice</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/fireworks-and-other-explosives">Fireworks and other explosives</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources">Safety resources</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/safety-spotlight-pocast">Safety Spotlight Podcast</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/industry-breakfasts">Industry Breakfasts</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/safety-checklists">Safety Checklists</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/safety-videos">Safety Videos</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/workplace-safety-posters">Workplace safety posters</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/translated-resources">Translated Resources</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources/glossary">Glossary</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry">Safety by industry</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/hospitality-and-tourism">Hospitality and tourism</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/retail">Retail Trade</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/health-and-community-services">Health and community services</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/office-and-business-services">Office and business services</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/electrical-and-electronics">Electrical and electronics</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/health-and-safety-portal/safety-by-industry/building-and-construction">Building and construction</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance">Legislation</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/acts-and-regulations">Acts and regulations</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/codes-of-practice">Codes of practice</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions">Enforcement and prosecutions</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions/enforceable-undertakings">Enforceable undertakings</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions/non-disturbance-notices">Non-Disturbance notices</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions/prohibition,-improvement-and-infringement-notices">Prohibition, improvement and infringement notices</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions/reviewable-decisions">Reviewable decisions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/enforcement-and-prosecutions/prosecutions">Prosecutions</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/workplace-inspections">Workplace inspections</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/workplace-inspections/provisional-improvement-notices">Inspectors and workplace issues</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/long-service-leave">Long service leave</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/laws-and-compliance/long-service-leave/guidance-material">Guidance material</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/laws-and-compliance/industrial-manslaughter">Industrial Manslaughter </a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/workers-compensation">Workers&#039; compensation</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/making-a-claim">How to make a workers&#039; compensation claim</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/your-entitlements">Injured Worker Entitlements</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/who-is-an-employer">Who is an employer, and the employer&#039;s obligations</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/approved-insurers">Licensed insurers </a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/who-is-a-worker">Who is and who is not a worker?</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/cross-border-workers">Insurance for workers who are in another state (cross-border workers)</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/injury-management-and-rehabilitation">Injury management and rehabilitation</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/penalties-for-non-compliance">Penalties for not holding workers&#039; compensation insurance </a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action">Enforcement action</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2018-enforcement-actions">2018 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2017-enforcement-actions">2017 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2016-enforcement-actions">2016 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2015-enforcement-actions">2015 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2014-enforcement-actions">2014 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2013-enforcement-actions">2013 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2012-enforcement-actions">2012 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2011-enforcement-actions">2011 Enforcement Actions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/workers-compensation/enforcement-action/2010-enforcement-actions">2010 Enforcement Actions</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/return-to-work-coordinators">Return to work coordinators</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/workplace-rehabilitation-provider-licensing">Workplace rehabilitation provider licensing</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/rehabilitation-provider-approval">Rehabilitation provider approval</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/return-to-work-guide">Return To Work Guide</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/workers-compensation/5-step-support-for-supervisors">Managing the relationship with an injured or ill worker during return to work</a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration">Licensing and registration</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/public-register">Public register</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/dangerous-goods-driver-licensing">Dangerous goods driver licences</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/licensing-and-registration/dangerous-goods-driver-licensing/register-of-dangerous-goods-driver-licenses">Register of dangerous goods driver licences</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/labour-hire-licensing">Labour Hire Licence</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/dangerous-goods-vehicle-licensing">Dangerous goods vehicle licensing</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/licensing-and-registration/dangerous-goods-vehicle-licensing/register-of-dangerous-goods-vehicles-licensing">Register of dangerous goods vehicle licences</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/shotfirer-licensing">Shotfirer licensing</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/asbestos-licensing">Asbestos licensing</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/fireworks-permits">Fireworks permits</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/high-risk-licensing">High risk licensing</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/plant-registration">Plant registration</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/white-cards-construction-induction">White cards (Construction induction)</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/whs-entry-permit-holders">WHS entry permit holders</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/licensing-forms">Licensing forms</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/automatic-mutual-recognition-amr-scheme">Automatic Mutual Recognition (AMR) scheme </a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/licensing-and-registration/lift-permit-approval">Lift Permit Approval</a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/initiatives">Initiatives</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/initiatives/survey-2024">WorkSafe ACT Workplace Safety Survey</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/initiatives/work-health-and-safety-prosecutions-review">Work Health and Safety Prosecutions Review </a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/initiatives/young-workers">Young Workers Strategy</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/initiatives/operation-safe-prospect">Operation Safe Prospect</a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/young-workers-portal">Young Workers</a>
+                                																		                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/about-worksafe-act">About WorkSafe ACT</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/about-worksafe-act/compliance-and-enforcement-policy">Compliance and enforcement policy</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media">News and media</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/social-media-terms-of-use">Social Media Terms of Use </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/cross-border-cooperation-focused-on-workplace-safety">Cross Border Cooperation focused on Workplace Safety</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/potential-privacy-breach-with-canberra-health-services">Potential Privacy Breach with Canberra Health Services </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/reminder-silica-training-must-be-completed-by-1-july-2023">Reminder: Silica training must be completed by 1 July 2023</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-release-agnew-building-supplies-pty-ltd-issued-$300,000-for-failure-to-comply-with-health-and-safety-duties">Agnew Building Supplies Pty Ltd Sentencing</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/sexual-assault-is-now-a-notifiable-incident-in-the-act">Sexual Assault is now a notifiable incident in the ACT</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/new-act-asbestos-advice-notice-for-use-from-1-july-2023">New ACT Asbestos Advice Notice for use from 1 July 2023</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/reminder-workplace-sexual-assault-is-now-a-notifiable-incident">Reminder: Workplace Sexual Assault is now a notifiable incident</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/worksafe-act-begins-enforcing-the-code-of-practice-for-managing-silica-dust-in-the-workplace">WorkSafe ACT Begins Enforcing The Code of Practice for Managing Silica Dust in the Workplace </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/new-managing-psychosocial-risks-at-work-code-of-practice">New Managing Psychosocial Risks at work Code of Practice </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/dont-fall-for-unsafe-work-this-christmas">Don&#039;t fall for unsafe work this Christmas </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/dont-be-a-grinch-to-retail-and-hospitality-workers-this-season">Don&#039;t be a Grinch to retail and hospitality workers this season</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/better-ho-ho-hope-santa-gets-safe-working-conditions">Better ho-ho-hope Santa gets safe working conditions</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/intelligence-led-inspection-campaign">Intelligence-led Inspection Campaign</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/worksafe-act-thanks-businesses-for-their-cooperation-with-bonded-asbestos-contamination-investigation">WorkSafe ACT thanks businesses for their cooperation with bonded asbestos contamination investigation</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/update-on-bonded-asbestos-contamination-in-act-mulch">Update on Bonded Asbestos Contamination in ACT Mulch </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/update-on-bonded-asbestos-contamination-in-act-mulch-4-negative-results-received">Update on bonded asbestos contamination in ACT mulch: 4 negative results received</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/update-on-bonded-asbestos-contamination-in-act-mulch2">Update on bonded asbestos contamination in ACT mulch</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/small-quantity-of-friable-asbestos-identified-on-residential-site">Small quantity of friable asbestos identified on residential site </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-alert-worksafe-act-continues-industry-breakfast-series-focus-on-education">Media Alert: WorkSafe ACT Continues Industry Breakfast Series: Focus on Education</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-release-metal-manufactures-pty-ltd-and-transport-canberra-and-city-services-convicted-of-whs-offences">Media Release: Metal Manufactures Pty Ltd and Transport Canberra and City Services Convicted of WHS Offences</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-release-put-safety-first-and-get-home-safe">Media Release: Put Safety First and Get Home Safe</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/__data/assets/pdf_file/0004/2850457/MEDIA-RELEASE_-WorkSafe-ACT-13-May-2025_CDPP-Final.pdf">MEDIA-RELEASE_-WorkSafe-ACT-13-May-2025_CDPP-Final.pdf</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-releaseover-$1-million-in-fines-imposed-latest-sentencing">MEDIA RELEASE: Over $1 Million in fines imposed latest sentencing</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/international-workers-memorial-2025">Media Alert: International Workers&#039; Memorial 2025</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-release-court-imposes-$400,000-fine-for-asbestos-violations-at-renovation-site">Media Release: Court imposes $400,000 fine for asbestos violations at renovation site</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/media-release-hannaford-convicted-of-category-2-offence">Media Release:  Hannaford convicted of Category 2 offence</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/enforceable-undertaking-for-demolition-environmental-civil-contractors-pty-ltd">Enforceable Undertaking for Demolition Environmental Civil Contractors Pty Ltd</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/fed-consulting-services-pty-ltd">Company and director convicted after worker seriously injured by excavator</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/real-aussie-sheds">Company convicted after worker injured in fall from height at Jervis Bay worksite</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/worksafe-act-weekend-operation-identifies-construction-safety-concerns">WorkSafe ACT weekend operation identifies construction safety concerns</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media/four-whs-prosecutions-reinforce-importance-of-managing-workplace-risks">Four WHS prosecutions reinforce importance of managing workplace risks</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/about-worksafe-act/publications">Publications</a>
+                                                																		                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/about-worksafe-act/national-safe-work-month-2026">National Safe Work Month 2026</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/national-safe-work-month-2026/national-safe-work-month-2026-campaign-kit">National Safe Work Month 2026 campaign kit</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/data">Data</a>
+                                														   
+                                    <ul>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/data/data-snapshots">Data snapshots</a>
+                                                														   
+                                                    <ul>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/data/data-snapshots/data-snapshot-small-business">Data snapshot - Small business </a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/data/data-snapshots/data-snapshot-psychosocial">Data snapshot - Psychosocial</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/data/data-snapshots/data-snapshot-falls-from-heights">Data snapshot - Falls from heights</a></li>
+                                                                                                                    <li><a href="https://www.worksafe.act.gov.au/data/data-snapshots/data-snapshot-msds">Data snapshot - MSDs</a></li>
+                                                                                                            </ul>
+                                                				                                            </li>
+                                                                                    <li>
+                                                <a href="https://www.worksafe.act.gov.au/data/compliance-and-enforcement-data">Compliance and enforcement data </a>
+                                                																		                                            </li>
+                                                                            </ul>
+                                				                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/notify">Notify</a>
+                                																		                            </li>
+                                                     <li>
+                                <a href="https://www.worksafe.act.gov.au/careers2">Careers</a>
+                                																		                            </li>
+                                             </ul>
+                				            </nav>
+         </div> <!-- End Right Column -->
+
+
+        </div> <!-- End Page Contents -->
+
+        <!-- Begin Footer -->
+<footer id="footer" class="footer">
+    <!-- Only print Initiatives on pages that are flagged as requiring it -->
+    
+        <div class="row">  <!-- Begin Initiatives -->
+            <div class="col-12 col-md-10 offset-md-1">
+                <div class="row tile-grid initiativesTilesContainer">
+                    <div class="col-12 col-sm-6 col-md-3"> <!-- Begin Initiative Tile Column -->
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/psychosocial-hazards
+        "
+        
+        
+        
+        class="unstyled"
+    >
+        <div class="tile block unpadded outlined">
+             <div class="heading" style="background: url('https://www.worksafe.act.gov.au/__data/assets/image/0010/1635778/InitiativesTile-MentalHealth.jpg'); background-repeat: no-repeat; background-position: center center; background-size: cover;">
+             </div>
+             <div class="content">
+                <div class="title">
+                     <p class="text-black text-bold text-large text-center">Psychosocial </p>
+                </div>
+                <div class="body">
+                    <p class="text-grey text-semi-bold text-center">Psychological health, just like physical health, is an important part of WHS</p>
+                </div>
+            </div>
+            <div class="footing">
+                <span class="btn btn-learn-more"></span>
+            </div>
+        </div>
+    </a>
+</div> <!-- End Initiative Tile Column --><div class="col-12 col-sm-6 col-md-3"> <!-- Begin Initiative Tile Column -->
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/licensing-and-registration/labour-hire-licensing
+        "
+        
+        
+        
+        class="unstyled"
+    >
+        <div class="tile block unpadded outlined">
+             <div class="heading" style="background: url('https://www.worksafe.act.gov.au/__data/assets/image/0008/1772081/LHL-tile-Option-3.jpg'); background-repeat: no-repeat; background-position: center center; background-size: cover;">
+             </div>
+             <div class="content">
+                <div class="title">
+                     <p class="text-black text-bold text-large text-center">Labour Hire Licence</p>
+                </div>
+                <div class="body">
+                    <p class="text-grey text-semi-bold text-center">Find out more and apply online today</p>
+                </div>
+            </div>
+            <div class="footing">
+                <span class="btn btn-learn-more"></span>
+            </div>
+        </div>
+    </a>
+</div> <!-- End Initiative Tile Column --><div class="col-12 col-sm-6 col-md-3"> <!-- Begin Initiative Tile Column -->
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/health-and-safety-portal/safety-resources
+        "
+        
+        
+        
+        class="unstyled"
+    >
+        <div class="tile block unpadded outlined">
+             <div class="heading" style="background: url('https://www.worksafe.act.gov.au/__data/assets/image/0004/2979571/green.jpg'); background-repeat: no-repeat; background-position: center center; background-size: cover;">
+             </div>
+             <div class="content">
+                <div class="title">
+                     <p class="text-black text-bold text-large text-center">Safety Resources</p>
+                </div>
+                <div class="body">
+                    <p class="text-grey text-semi-bold text-center">Find workplace health and safety resources</p>
+                </div>
+            </div>
+            <div class="footing">
+                <span class="btn btn-learn-more"></span>
+            </div>
+        </div>
+    </a>
+</div> <!-- End Initiative Tile Column --><div class="col-12 col-sm-6 col-md-3"> <!-- Begin Initiative Tile Column -->
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/young-workers-portal
+        "
+        
+        
+        
+        class="unstyled"
+    >
+        <div class="tile block unpadded outlined">
+             <div class="heading" style="background: url('https://www.worksafe.act.gov.au/__data/assets/image/0006/1635783/InitiativesTile-YoungWorkers.jpg'); background-repeat: no-repeat; background-position: center center; background-size: cover;">
+             </div>
+             <div class="content">
+                <div class="title">
+                     <p class="text-black text-bold text-large text-center">Young Workers</p>
+                </div>
+                <div class="body">
+                    <p class="text-grey text-semi-bold text-center">A proactive approach to the safety and wellbeing of young workers.</p>
+                </div>
+            </div>
+            <div class="footing">
+                <span class="btn btn-learn-more"></span>
+            </div>
+        </div>
+    </a>
+</div> <!-- End Initiative Tile Column --><div class="col-12 col-sm-6 col-md-3"> <!-- Begin Initiative Tile Column -->
+    <a href=
+        "
+            https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe
+        "
+        
+        
+        
+        class="unstyled"
+    >
+        <div class="tile block unpadded outlined">
+             <div class="heading" style="background: url('https://www.worksafe.act.gov.au/__data/assets/image/0009/1635768/Mining-Image.jpg'); background-repeat: no-repeat; background-position: center center; background-size: cover;">
+             </div>
+             <div class="content">
+                <div class="title">
+                     <p class="text-black text-bold text-large text-center">Notify Worksafe ACT</p>
+                </div>
+                <div class="body">
+                    <p class="text-grey text-semi-bold text-center">If you have a concern, complaint or an incident/event to report</p>
+                </div>
+            </div>
+            <div class="footing">
+                <span class="btn btn-learn-more"></span>
+            </div>
+        </div>
+    </a>
+</div> <!-- End Initiative Tile Column -->
+
+
+
+ <!-- Initiatives Tiles Asset Listing -->
+                </div>
+            </div>
+        </div> <!-- End Initiatives -->
+    
+
+    <!-- Only print AcknowledgementOfCountry on pages that are flagged as requiring it -->
+    
+        <div class="row acknowledgementOfCountry">  <!-- Begin Acknowledgement Of Country -->
+            <div class="col-md-1 offset-md-2">
+                <div class="act act-indigenous act-3x"></div>
+            </div>
+            <div class="col-md-7">
+                <h4><a href="https://www.act.gov.au/community/aboriginal-and-torres-strait-islander-peoples/indigenous-protocols-in-the-act">Acknowledgement of Country</a></h4>
+                <p>We acknowledge the Ngunnawal people as traditional custodians of the ACT and recognise any other people or families with connection to the lands of the ACT and region. We acknowledge and respect their continuing culture and the contribution they make to the life of this city and this region.</p>
+            </div>
+        </div>  <!-- End Acknowledgement of Country -->
+    
+    
+    <div class="row topHalf">
+        <div class="col-md-10 offset-md-1"> <!-- Begin Outer Column -->
+            <div class="row"> <!-- Begin Inner Row -->
+                <div class="col-md-4">
+                    <ul>
+                        <li>
+                            <p>Stay Connected</p>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/forms/subscribe-to-alerts">Subscription to Alerts</a>
+                            </li>
+                             <li>
+                            <a title="Follow us on Facebook" class="social_media_icon" href="https://www.facebook.com/p/WorkSafe-ACT-61560530371041/" target="_blank">
+                   <i class="fab fa-facebook-square"></i>
+                            </a>
+                              <a title="Follow us on Instagram" class="social_media_icon" href="https://www.instagram.com/worksafeact/" target="_blank">
+                   <i class="fab fa-instagram"></i>
+                            </a>
+                              <a title="Follow us on LinkedIn" class="social_media_icon" href="https://au.linkedin.com/company/worksafe-act" target="_blank">
+                     <i class="fab fa-linkedin"></i>
+                            </a>
+                             <a title="Follow us on Spotify" class="social_media_icon" href="https://open.spotify.com/show/7dTFw5AUO950CfAxEdH8GU" target="_blank">
+                     <i class="fab fa-spotify"></i>
+                            </a>
+                                 <a title="Follow us on YouTube" class="social_media_icon" href="https://www.youtube.com/@worksafe_act/videos" target="_blank">
+                     <i class="fab fa-youtube"></i>
+                            </a>
+                        </li>
+                            
+                            </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <li>
+                            <p>News and Publications</p>
+                        </li>
+                        <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/news-and-media">News and media</a></li>
+                        <li><a href="https://www.worksafe.act.gov.au/about-worksafe-act/publications">Publications</a></li>
+                                            </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <li>
+                            <p>Getting Help</p>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/health-and-safety-portal/notify-worksafe">Notify WorkSafe of a Notifiable Incident</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/contact-us">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>  <!-- End Inner Row -->
+        </div> <!-- End Outer Column -->
+    </div> <!-- End topHalf -->
+    <div class="row bottomHalf">
+        <div class="col-md-10 offset-md-1"> <!-- Begin Outer Column -->
+            <div class="row"> <!-- Begin Inner Row -->
+                <div class="col-md-12">
+                    <ul>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/accessibility">Accessibility</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/languages">Languages</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/privacy">Privacy</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/disclaimer">Disclaimer</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/copyright">Copyright</a>
+                        </li>
+                        <li>
+                            <a href="https://www.worksafe.act.gov.au/sitemap">Sitemap</a>
+                        </li>
+                        <li>
+                            <a title="Mail WorkSafe ACT" href="mailto:worksafe@act.gov.au">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div> <!-- End Inner Row -->
+        </div>  <!-- End Outer Column -->
+    </div> <!-- End bottomHalf -->
+</footer>
+<!-- End Footer --><script>
+   //Hide Explore More section on specific pages that do not want it to be displayed
+    document.addEventListener("DOMContentLoaded", function() {
+        
+            var exploreMore = document.getElementById("exploreMore")
+            if (exploreMore != undefined)
+                exploreMore.style.display = "none";
+            
+    });
+</script> <!-- Footer -->
+        
+      </div> <!-- End container-fluid -->
+    </main>
+
+   <button id="btnScrollToTop" class="btn" onclick="btnScrollToTop_click()"><i class="fas fa-hand-point-up"></i><p>Back to Top</p></button>
+    
+    <!-- Scripts -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0010/1635265/jquery-3.3.1.js"></script> <!-- JQuery -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0009/1635264/bootstrap-4.3.1.js"></script> <!-- Bootstrap -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0003/1635267/mmenu.polyfills.js"></script> <!-- MMenu Polyfills -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0011/1635266/mmenu.js"></script> <!-- MMenu -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0004/1635268/scrollNav.js"></script> <!-- ScrollNav -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0005/1635269/slick.js"></script> <!-- Slick -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0009/1696275/papaparse.min.js"></script> <!-- PapaParse -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0008/1696274/datatables.js"></script> <!-- DataTables -->
+    <script type="text/javascript" src="https://www.worksafe.act.gov.au/__data/assets/js_file/0008/1635263/custom.js"></script> <!-- Custom.js -->
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> <!-- Google Translate -->
+   </div> <!-- End Nav Wrapper for MMenu --> 
+   <script>
+
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-179255025-1', 'auto');
+  ga('send', 'pageview');
+
+
+if (typeof jQuery != 'undefined') {
+    var filetypes = /\.(zip|exe|dmg|pdf|doc.*|xls.*|ppt.*|mp3|txt|rar|wma|mov|avi|wmv|flv|wav|jpg|jpeg|gif|png)$/i;
+    var baseHref = '';
+    if (jQuery('base').attr('href') != undefined) baseHref = jQuery('base').attr('href');
+    var hrefRedirect = '';
+
+    jQuery('body').on('click', 'a', function(event) {
+        var el = jQuery(this);
+        var track = true;
+        var href = (typeof(el.attr('href')) != 'undefined' ) ? el.attr('href') : '';
+        var isThisDomain = href.match(document.domain.split('.').reverse()[1] + '.' + document.domain.split('.').reverse()[0]);
+        if (!href.match(/^javascript:/i)) {
+            var elPv = [];
+            var elEv = []; elEv.value=0, elEv.non_i=false;
+            if (href.match(/^mailto\:/i)) {
+                elEv.category = 'email';
+                elEv.action = 'click';
+                elEv.label = href.replace(/^mailto\:/i, '');
+                elEv.loc = href;
+            }
+            else if (href.match(filetypes)) {
+                var extension = (/[.]/.exec(href)) ? /[^.]+$/.exec(href) : undefined;
+                elEv.category = 'download';
+                elEv.action = 'click-' + extension[0];
+                elEv.label = href.replace(/ /g,'-');
+                elEv.loc = baseHref + href;
+                elPv.loc = href.replace(/^.*\/\/[^\/]+/, '');
+            }
+            else if (href.match(/^https?\:/i) && !isThisDomain) {
+                elEv.category = 'external';
+                elEv.action = 'click';
+                elEv.label = href.replace(/^https?\:\/\//i, '');
+                elEv.non_i = true;
+                elEv.loc = href;
+            }
+            else if (href.match(/^tel\:/i)) {
+                elEv.category = 'telephone';
+                elEv.action = 'click';
+                elEv.label = href.replace(/^tel\:/i, '');
+                elEv.loc = href;
+            }
+            else track = false;
+
+            if (track) {
+                var ret = true;
+
+                if((elEv.category == 'external' || elEv.category == 'download') && (el.attr('target') == undefined || el.attr('target').toLowerCase() != '_blank') ) {
+                    hrefRedirect = elEv.loc;
+
+                    if (elEv.category == 'download') {
+                        relativeLabel = elEv.label.replace(/^.*\/\/[^\/]+/, '');
+                        relativeLoc = elPv.loc.replace(/^.*\/\/[^\/]+/, '');
+                        ga('send','event', elEv.category.toLowerCase(),elEv.action.toLowerCase(),relativeLabel.toLowerCase(),elEv.value,{
+                            'nonInteraction': elEv.non_i
+                        });
+                        ga('send','pageview', relativeLoc,{
+                            'nonInteraction': elEv.non_i,
+                           'hitCallback': gaHitCallbackHandler
+                        });
+                    }
+                    else {
+                        ga('send','event', elEv.category.toLowerCase(),elEv.action.toLowerCase(),elEv.label.toLowerCase(),elEv.value,{
+                            'nonInteraction': elEv.non_i,
+                            'hitCallback': gaHitCallbackHandler
+                        });
+                    }
+
+                    ret = false;
+                }
+                else {
+                    ga('send','event', elEv.category.toLowerCase(),elEv.action.toLowerCase(),elEv.label.toLowerCase(),elEv.value,{
+                        'nonInteraction': elEv.non_i
+                    });
+                }
+
+                return ret;
+            }
+        }
+    });
+
+
+
+    gaHitCallbackHandler = function() {
+        window.location.href = hrefRedirect;
+    }
+}
+
+
+</script>
+
+  
+
+</body>
+</html>
